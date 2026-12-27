@@ -2,6 +2,8 @@
 
 A desktop network bandwidth and throughput monitor built with Python, `tkinter`, `psutil`, and `matplotlib`. It tracks live download, upload, and combined rates across all interfaces or a single network adapter, complete with rolling charts, threshold alerts, and CSV/PNG exports.
 
+<img width="1920" height="1020" alt="img" src="https://github.com/user-attachments/assets/ac3edc6f-ab22-4a6d-bcd0-497a3106b67a" />
+
 ## Features
 
 - **Live Telemetry Cards:** Real-time readouts for current download/upload rates (with session averages), peak total throughput (and timestamp), and cumulative session data.
